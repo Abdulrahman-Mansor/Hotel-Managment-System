@@ -52,7 +52,6 @@ public class ServicesPanel extends CenterPanelChildForm {
         } catch (SQLException ex) {
             System.out.println(ex);
         }
-        
         serviceNameCombo.setSelectedIndex(-1);
         serviceTypeCombo.setSelectedIndex(-1);
         roomNumberCombo.setSelectedIndex(-1);
